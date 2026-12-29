@@ -15,3 +15,11 @@ RSA（递归系统架构）探索系统与扩展的统一抽象：宿主与插�
 - [Open questions](docs/OPEN-QUESTIONS.md)
 
 RSA is not a universal runtime. Existing runtimes may be mapped through domain profiles. PACN remains an independent project.
+
+## Phase 0 research checkpoint
+
+- [Primary-source evidence and comparison](docs/research/PRIOR-ART-EVIDENCE.md)
+- [Cross-domain semantic challenges](docs/research/SEMANTIC-CHALLENGES.md)
+- [Candidate decision and gate status](docs/research/PHASE-0-DECISION.md)
+
+Recursive composition is established prior art. Independent value remains unproven; the current hypothesis is evidence-aware cross-domain modeling.
