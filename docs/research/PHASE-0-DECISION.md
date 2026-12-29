@@ -25,3 +25,9 @@ Keep Unit as candidate only. Distinguish definition, instance, external observat
 Next: perform SC-01 to SC-10 comparison with three illustrative mappings and explicit expected assertions; check Acme and Fractal encodings before proposing new primitives. If equivalent, consider a mapping/profile project based on existing technology or stop. If a measurable gap survives, propose a minimal core in Phase 1.
 
 Phase 0 remains open. Existing candidate metamodel is not approved. No changes to PACN; no runtime work.
+
+## Experiment 01 update
+
+See [worked comparison](CROSS-DOMAIN-EXPERIMENT-01.md) and [recorded output](../../research/experiment-01/results.json). All ten scenarios have plausible manual encodings in native, Fractal, Acme and candidate RSA models with extensions. Candidate observation harness executed 32/32 passing assertions (26 scenario assertions and six negative/mutation checks). It is an exact-scope lookup/cycle-detection experiment, not a native permission evaluator or four-model executable comparison.
+
+G0-3: illustrative evidence only; no production integration problem independently demonstrated. G0-4: manual comparison begun, measurable benefit not demonstrated. G0-5: still open. Next: implement an Acme family or equivalent concrete typed-property representation with independent extraction, compare with the same oracle and count semantic rules/encoding effort. Also investigate existing interchange and modeling standards before any independent-standard decision. Do not start Phase 1 as normative work yet.
