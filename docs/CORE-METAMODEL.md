@@ -35,3 +35,7 @@ Negative cases: containment cycle, incompatible interface binding, unauthorized 
 ## Experiment 02 qualification
 
 The [experiment report](research/CROSS-DOMAIN-EXPERIMENT-02.md) demonstrates preservation of selected scoped facts, not necessity of first-class Unit, Interface, Relation or Observation types. Treat unknown and contradictory evidence as distinct candidate states. The original composition-closure hypothesis remains untested; boundary substitution and extension admissibility require explicit counterexamples before freezing any core model.
+
+## Experiment 03 qualification
+
+[Conditional closure and substitution](research/RECURSIVE-COMPOSITION-EXPERIMENT-03.md) are established for a restricted finite, deterministic, total, sequential behavioral profile under domain compatibility, explicit fixture-local admission and effect-label ceilings. This is not closure under unrestricted composition. The profile does not cover stateful/distributed execution or actual authorization enforcement. Behavioral equivalence does not imply identity or admission. No candidate metamodel primitives are frozen.
