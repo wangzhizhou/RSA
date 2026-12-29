@@ -23,3 +23,10 @@ RSA is not a universal runtime. Existing runtimes may be mapped through domain p
 - [Candidate decision and gate status](docs/research/PHASE-0-DECISION.md)
 
 Recursive composition is established prior art. Independent value remains unproven; the current hypothesis is evidence-aware cross-domain modeling.
+
+### Cross-domain experiment 01
+
+- [Worked comparison](docs/research/CROSS-DOMAIN-EXPERIMENT-01.md)
+- [Executable observation fixture](research/experiment-01/experiment-01.mjs) and [recorded results](research/experiment-01/results.json)
+
+Ten synthetic scenarios were manually mapped to native, Fractal, Acme and RSA representations. The candidate observation harness passed 32/32 assertions; comparative semantic superiority is not established.
