@@ -1,0 +1,1517 @@
+{
+  "model": {
+    "family": "ObservedRelations",
+    "systems": {
+      "SC-01": {
+        "components": {
+          "browser": {
+            "ports": {
+              "r0s": {}
+            }
+          },
+          "ext": {
+            "ports": {
+              "r0o": {},
+              "r1s": {}
+            }
+          },
+          "site": {
+            "ports": {
+              "r1o": {}
+            }
+          }
+        },
+        "connectors": {
+          "r0": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "hosts"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r1": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "read"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "deny"
+              }
+            }
+          }
+        },
+        "attachments": [
+          {
+            "component": "browser",
+            "port": "r0s",
+            "connector": "r0",
+            "role": "source"
+          },
+          {
+            "component": "ext",
+            "port": "r0o",
+            "connector": "r0",
+            "role": "target"
+          },
+          {
+            "component": "ext",
+            "port": "r1s",
+            "connector": "r1",
+            "role": "source"
+          },
+          {
+            "component": "site",
+            "port": "r1o",
+            "connector": "r1",
+            "role": "target"
+          }
+        ]
+      },
+      "SC-02": {
+        "components": {
+          "paper": {
+            "ports": {
+              "r0s": {},
+              "r1s": {}
+            }
+          },
+          "A": {
+            "ports": {
+              "r0o": {},
+              "r2o": {},
+              "r3s": {}
+            }
+          },
+          "B": {
+            "ports": {
+              "r1o": {},
+              "r2s": {},
+              "r3o": {}
+            }
+          }
+        },
+        "connectors": {
+          "r0": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "hosts"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r1": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "hosts"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r2": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "depends"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r3": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "contains"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "no"
+              }
+            }
+          }
+        },
+        "attachments": [
+          {
+            "component": "paper",
+            "port": "r0s",
+            "connector": "r0",
+            "role": "source"
+          },
+          {
+            "component": "A",
+            "port": "r0o",
+            "connector": "r0",
+            "role": "target"
+          },
+          {
+            "component": "paper",
+            "port": "r1s",
+            "connector": "r1",
+            "role": "source"
+          },
+          {
+            "component": "B",
+            "port": "r1o",
+            "connector": "r1",
+            "role": "target"
+          },
+          {
+            "component": "B",
+            "port": "r2s",
+            "connector": "r2",
+            "role": "source"
+          },
+          {
+            "component": "A",
+            "port": "r2o",
+            "connector": "r2",
+            "role": "target"
+          },
+          {
+            "component": "A",
+            "port": "r3s",
+            "connector": "r3",
+            "role": "source"
+          },
+          {
+            "component": "B",
+            "port": "r3o",
+            "connector": "r3",
+            "role": "target"
+          }
+        ]
+      },
+      "SC-03": {
+        "components": {
+          "host": {
+            "ports": {
+              "r0s": {}
+            }
+          },
+          "client": {
+            "ports": {
+              "r0o": {},
+              "r1s": {}
+            }
+          },
+          "remote": {
+            "ports": {
+              "r1o": {},
+              "r2s": {}
+            }
+          },
+          "tool": {
+            "ports": {
+              "r2o": {}
+            }
+          }
+        },
+        "connectors": {
+          "r0": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "hosts"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r1": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "session"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r2": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "exposes"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          }
+        },
+        "attachments": [
+          {
+            "component": "host",
+            "port": "r0s",
+            "connector": "r0",
+            "role": "source"
+          },
+          {
+            "component": "client",
+            "port": "r0o",
+            "connector": "r0",
+            "role": "target"
+          },
+          {
+            "component": "client",
+            "port": "r1s",
+            "connector": "r1",
+            "role": "source"
+          },
+          {
+            "component": "remote",
+            "port": "r1o",
+            "connector": "r1",
+            "role": "target"
+          },
+          {
+            "component": "remote",
+            "port": "r2s",
+            "connector": "r2",
+            "role": "source"
+          },
+          {
+            "component": "tool",
+            "port": "r2o",
+            "connector": "r2",
+            "role": "target"
+          }
+        ]
+      },
+      "SC-04": {
+        "components": {
+          "C1": {
+            "ports": {
+              "r0s": {},
+              "r2s": {}
+            }
+          },
+          "X": {
+            "ports": {
+              "r0o": {},
+              "r1o": {},
+              "r2o": {},
+              "r3o": {}
+            }
+          },
+          "C2": {
+            "ports": {
+              "r1s": {},
+              "r3s": {}
+            }
+          }
+        },
+        "connectors": {
+          "r0": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "contains"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t0"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r1": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "contains"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t0"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r2": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "contains"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "no"
+              }
+            }
+          },
+          "r3": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "contains"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          }
+        },
+        "attachments": [
+          {
+            "component": "C1",
+            "port": "r0s",
+            "connector": "r0",
+            "role": "source"
+          },
+          {
+            "component": "X",
+            "port": "r0o",
+            "connector": "r0",
+            "role": "target"
+          },
+          {
+            "component": "C2",
+            "port": "r1s",
+            "connector": "r1",
+            "role": "source"
+          },
+          {
+            "component": "X",
+            "port": "r1o",
+            "connector": "r1",
+            "role": "target"
+          },
+          {
+            "component": "C1",
+            "port": "r2s",
+            "connector": "r2",
+            "role": "source"
+          },
+          {
+            "component": "X",
+            "port": "r2o",
+            "connector": "r2",
+            "role": "target"
+          },
+          {
+            "component": "C2",
+            "port": "r3s",
+            "connector": "r3",
+            "role": "source"
+          },
+          {
+            "component": "X",
+            "port": "r3o",
+            "connector": "r3",
+            "role": "target"
+          }
+        ]
+      },
+      "SC-05": {
+        "components": {
+          "I1": {
+            "ports": {
+              "r0s": {}
+            }
+          },
+          "D": {
+            "ports": {
+              "r0o": {},
+              "r1o": {}
+            }
+          },
+          "I2": {
+            "ports": {
+              "r1s": {}
+            }
+          }
+        },
+        "connectors": {
+          "r0": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "instanceOf"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r1": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "instanceOf"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          }
+        },
+        "attachments": [
+          {
+            "component": "I1",
+            "port": "r0s",
+            "connector": "r0",
+            "role": "source"
+          },
+          {
+            "component": "D",
+            "port": "r0o",
+            "connector": "r0",
+            "role": "target"
+          },
+          {
+            "component": "I2",
+            "port": "r1s",
+            "connector": "r1",
+            "role": "source"
+          },
+          {
+            "component": "D",
+            "port": "r1o",
+            "connector": "r1",
+            "role": "target"
+          }
+        ]
+      },
+      "SC-06": {
+        "components": {
+          "K": {
+            "ports": {
+              "r0s": {},
+              "r3s": {},
+              "r4s": {}
+            }
+          },
+          "X": {
+            "ports": {
+              "r0o": {},
+              "r1s": {},
+              "r2s": {}
+            }
+          },
+          "p": {
+            "ports": {
+              "r1o": {},
+              "r3o": {}
+            }
+          },
+          "q": {
+            "ports": {
+              "r2o": {},
+              "r4o": {}
+            }
+          }
+        },
+        "connectors": {
+          "r0": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "contains"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r1": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "exposes"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r2": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "exposes"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r3": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "exposes"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r4": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "exposes"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "no"
+              }
+            }
+          }
+        },
+        "attachments": [
+          {
+            "component": "K",
+            "port": "r0s",
+            "connector": "r0",
+            "role": "source"
+          },
+          {
+            "component": "X",
+            "port": "r0o",
+            "connector": "r0",
+            "role": "target"
+          },
+          {
+            "component": "X",
+            "port": "r1s",
+            "connector": "r1",
+            "role": "source"
+          },
+          {
+            "component": "p",
+            "port": "r1o",
+            "connector": "r1",
+            "role": "target"
+          },
+          {
+            "component": "X",
+            "port": "r2s",
+            "connector": "r2",
+            "role": "source"
+          },
+          {
+            "component": "q",
+            "port": "r2o",
+            "connector": "r2",
+            "role": "target"
+          },
+          {
+            "component": "K",
+            "port": "r3s",
+            "connector": "r3",
+            "role": "source"
+          },
+          {
+            "component": "p",
+            "port": "r3o",
+            "connector": "r3",
+            "role": "target"
+          },
+          {
+            "component": "K",
+            "port": "r4s",
+            "connector": "r4",
+            "role": "source"
+          },
+          {
+            "component": "q",
+            "port": "r4o",
+            "connector": "r4",
+            "role": "target"
+          }
+        ]
+      },
+      "SC-07": {
+        "components": {
+          "service": {
+            "ports": {
+              "r0s": {}
+            }
+          },
+          "api": {
+            "ports": {
+              "r0o": {}
+            }
+          }
+        },
+        "connectors": {
+          "r0": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "interface"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          }
+        },
+        "attachments": [
+          {
+            "component": "service",
+            "port": "r0s",
+            "connector": "r0",
+            "role": "source"
+          },
+          {
+            "component": "api",
+            "port": "r0o",
+            "connector": "r0",
+            "role": "target"
+          }
+        ]
+      },
+      "SC-08": {
+        "components": {
+          "paper": {
+            "ports": {
+              "r0s": {},
+              "r1s": {},
+              "r4s": {}
+            }
+          },
+          "A": {
+            "ports": {
+              "r0o": {},
+              "r2s": {},
+              "r3o": {}
+            }
+          },
+          "B": {
+            "ports": {
+              "r1o": {},
+              "r2o": {},
+              "r3s": {}
+            }
+          },
+          "cycle": {
+            "ports": {
+              "r4o": {}
+            }
+          }
+        },
+        "connectors": {
+          "r0": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "hosts"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r1": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "hosts"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r2": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "depends"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r3": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "depends"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r4": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "load"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "reject"
+              }
+            }
+          }
+        },
+        "attachments": [
+          {
+            "component": "paper",
+            "port": "r0s",
+            "connector": "r0",
+            "role": "source"
+          },
+          {
+            "component": "A",
+            "port": "r0o",
+            "connector": "r0",
+            "role": "target"
+          },
+          {
+            "component": "paper",
+            "port": "r1s",
+            "connector": "r1",
+            "role": "source"
+          },
+          {
+            "component": "B",
+            "port": "r1o",
+            "connector": "r1",
+            "role": "target"
+          },
+          {
+            "component": "A",
+            "port": "r2s",
+            "connector": "r2",
+            "role": "source"
+          },
+          {
+            "component": "B",
+            "port": "r2o",
+            "connector": "r2",
+            "role": "target"
+          },
+          {
+            "component": "B",
+            "port": "r3s",
+            "connector": "r3",
+            "role": "source"
+          },
+          {
+            "component": "A",
+            "port": "r3o",
+            "connector": "r3",
+            "role": "target"
+          },
+          {
+            "component": "paper",
+            "port": "r4s",
+            "connector": "r4",
+            "role": "source"
+          },
+          {
+            "component": "cycle",
+            "port": "r4o",
+            "connector": "r4",
+            "role": "target"
+          }
+        ]
+      },
+      "SC-09": {
+        "components": {
+          "import": {
+            "ports": {
+              "r0s": {}
+            }
+          },
+          "export": {
+            "ports": {
+              "r0o": {}
+            }
+          },
+          "proposal": {
+            "ports": {
+              "r1s": {}
+            }
+          },
+          "result": {
+            "ports": {
+              "r1o": {}
+            }
+          }
+        },
+        "connectors": {
+          "r0": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "compatible"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "no"
+              }
+            }
+          },
+          "r1": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "compose"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "reject"
+              }
+            }
+          }
+        },
+        "attachments": [
+          {
+            "component": "import",
+            "port": "r0s",
+            "connector": "r0",
+            "role": "source"
+          },
+          {
+            "component": "export",
+            "port": "r0o",
+            "connector": "r0",
+            "role": "target"
+          },
+          {
+            "component": "proposal",
+            "port": "r1s",
+            "connector": "r1",
+            "role": "source"
+          },
+          {
+            "component": "result",
+            "port": "r1o",
+            "connector": "r1",
+            "role": "target"
+          }
+        ]
+      },
+      "SC-10": {
+        "components": {
+          "browser": {
+            "ports": {
+              "r0s": {}
+            }
+          },
+          "ext": {
+            "ports": {
+              "r0o": {}
+            }
+          }
+        },
+        "connectors": {
+          "r0": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "hosts"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          }
+        },
+        "attachments": [
+          {
+            "component": "browser",
+            "port": "r0s",
+            "connector": "r0",
+            "role": "source"
+          },
+          {
+            "component": "ext",
+            "port": "r0o",
+            "connector": "r0",
+            "role": "target"
+          }
+        ]
+      },
+      "CONFLICT": {
+        "components": {
+          "E": {
+            "ports": {
+              "r0s": {},
+              "r1s": {}
+            }
+          },
+          "W": {
+            "ports": {
+              "r0o": {},
+              "r1o": {}
+            }
+          }
+        },
+        "connectors": {
+          "r0": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "read"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "allow"
+              }
+            }
+          },
+          "r1": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "read"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "deny"
+              }
+            }
+          }
+        },
+        "attachments": [
+          {
+            "component": "E",
+            "port": "r0s",
+            "connector": "r0",
+            "role": "source"
+          },
+          {
+            "component": "W",
+            "port": "r0o",
+            "connector": "r0",
+            "role": "target"
+          },
+          {
+            "component": "E",
+            "port": "r1s",
+            "connector": "r1",
+            "role": "source"
+          },
+          {
+            "component": "W",
+            "port": "r1o",
+            "connector": "r1",
+            "role": "target"
+          }
+        ]
+      },
+      "CYCLE": {
+        "components": {
+          "A": {
+            "ports": {
+              "r0s": {},
+              "r1o": {}
+            }
+          },
+          "B": {
+            "ports": {
+              "r0o": {},
+              "r1s": {}
+            }
+          }
+        },
+        "connectors": {
+          "r0": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "contains"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          },
+          "r1": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "contains"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "yes"
+              }
+            }
+          }
+        },
+        "attachments": [
+          {
+            "component": "A",
+            "port": "r0s",
+            "connector": "r0",
+            "role": "source"
+          },
+          {
+            "component": "B",
+            "port": "r0o",
+            "connector": "r0",
+            "role": "target"
+          },
+          {
+            "component": "B",
+            "port": "r1s",
+            "connector": "r1",
+            "role": "source"
+          },
+          {
+            "component": "A",
+            "port": "r1o",
+            "connector": "r1",
+            "role": "target"
+          }
+        ]
+      },
+      "SCOPE": {
+        "components": {
+          "E": {
+            "ports": {
+              "r0s": {},
+              "r1s": {}
+            }
+          },
+          "W": {
+            "ports": {
+              "r0o": {},
+              "r1o": {}
+            }
+          }
+        },
+        "connectors": {
+          "r0": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "read"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t0"
+              },
+              "result": {
+                "type": "string",
+                "value": "allow"
+              }
+            }
+          },
+          "r1": {
+            "roles": {
+              "source": {},
+              "target": {}
+            },
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "value": "read"
+              },
+              "scope": {
+                "type": "string",
+                "value": "t1"
+              },
+              "result": {
+                "type": "string",
+                "value": "deny"
+              }
+            }
+          }
+        },
+        "attachments": [
+          {
+            "component": "E",
+            "port": "r0s",
+            "connector": "r0",
+            "role": "source"
+          },
+          {
+            "component": "W",
+            "port": "r0o",
+            "connector": "r0",
+            "role": "target"
+          },
+          {
+            "component": "E",
+            "port": "r1s",
+            "connector": "r1",
+            "role": "source"
+          },
+          {
+            "component": "W",
+            "port": "r1o",
+            "connector": "r1",
+            "role": "target"
+          }
+        ]
+      }
+    }
+  },
+  "resources": {
+    "systems": {
+      "t1": {
+        "components": {
+          "disk": {
+            "properties": {
+              "capacity": {
+                "type": "int",
+                "value": 10
+              }
+            }
+          }
+        },
+        "connectors": {
+          "claim0": {
+            "properties": {
+              "amount": {
+                "type": "int",
+                "value": 6
+              }
+            }
+          },
+          "claim1": {
+            "properties": {
+              "amount": {
+                "type": "int",
+                "value": 5
+              }
+            }
+          }
+        }
+      },
+      "t2": {
+        "components": {
+          "disk": {
+            "properties": {
+              "capacity": {
+                "type": "int",
+                "value": 10
+              }
+            }
+          }
+        },
+        "connectors": {
+          "claim0": {
+            "properties": {
+              "amount": {
+                "type": "int",
+                "value": 6
+              }
+            }
+          },
+          "claim1": {
+            "properties": {
+              "amount": {
+                "type": "int",
+                "value": 4
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
