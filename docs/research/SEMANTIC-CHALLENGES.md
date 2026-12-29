@@ -33,3 +33,7 @@ No runtime is needed for the first comparison; a small set of hand-checkable sna
 ## Failure criteria
 
 Reject or narrow RSA if Fractal/Acme with small documented extensions deliver equivalent checks with comparable complexity, if source semantics are lost by normalization, or if the proposed core requires all profiles to implement domain-specific runtime mechanisms.
+
+## Execution status update
+
+Experiment 01 provides a [manual comparison](CROSS-DOMAIN-EXPERIMENT-01.md) and [candidate harness results](../../research/experiment-01/results.json). All ten scenarios were covered in illustrative snapshots. The 32 assertions passed in the research JavaScript environment. Native runtimes and baseline ADL parsers were not executed. The resource-allocation branch of SC-09 remains untested. Initial status above is historical.
