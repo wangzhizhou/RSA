@@ -44,3 +44,10 @@ Both the independent candidate and the Acme-inspired projection passed 33/33 che
 - [Executable experiment](research/experiment-03/experiment-03.mjs) and [results](research/experiment-03/results.json)
 
 A restricted finite deterministic sequential profile is closed under admissible composition by structural induction; exact observable equivalence supports substitution under independently checked admission. 30/30 checks passed, including nesting depth 64. Not a general system theorem or novelty claim.
+
+### Experiment 04
+
+- [Two executing host mechanisms](docs/research/HETEROGENEOUS-HOST-EXPERIMENT-04.md)
+- [Executable experiment](research/experiment-04/experiment-04.mjs) and [results](research/experiment-04/results.json)
+
+Local Node.js execution passed 31/31 checks across WebAssembly Core and a subprocess plugin host. This is not yet the Component Model / existing Agent Harness comparison; independent value remains unproven.
