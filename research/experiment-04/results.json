@@ -1,0 +1,198 @@
+{
+  "engine": "v22.16.0",
+  "sourceSha256": "05de27d7975feddb6f93af3e6272d802adf48e90f6ef710fba3f8f7cd73ddbe5",
+  "assertions": 31,
+  "passed": 31,
+  "checks": [
+    {
+      "id": "wasm:pair:0",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "id": "wasm:nested:0",
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "id": "wasm:replace:0",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "id": "wasm:pair:-7",
+      "expected": -12,
+      "actual": -12,
+      "pass": true
+    },
+    {
+      "id": "wasm:nested:-7",
+      "expected": -11,
+      "actual": -11,
+      "pass": true
+    },
+    {
+      "id": "wasm:replace:-7",
+      "expected": -12,
+      "actual": -12,
+      "pass": true
+    },
+    {
+      "id": "wasm:pair:2147483647",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "wasm:nested:2147483647",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "id": "wasm:replace:2147483647",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "wasm:invalid-input",
+      "expected": "error:invalid-input",
+      "actual": "error:invalid-input",
+      "pass": true
+    },
+    {
+      "id": "wasm:bad-signature",
+      "expected": "error:incompatible",
+      "actual": "error:incompatible",
+      "pass": true
+    },
+    {
+      "id": "wasm:effect",
+      "expected": "error:effect-not-admitted",
+      "actual": "error:effect-not-admitted",
+      "pass": true
+    },
+    {
+      "id": "wasm:replace-in-host",
+      "expected": 17,
+      "actual": 17,
+      "pass": true
+    },
+    {
+      "id": "wasm:admission",
+      "expected": "error:not-admitted",
+      "actual": "error:not-admitted",
+      "pass": true
+    },
+    {
+      "id": "process:pair:0",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "id": "process:nested:0",
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "id": "process:replace:0",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "id": "process:pair:-7",
+      "expected": -12,
+      "actual": -12,
+      "pass": true
+    },
+    {
+      "id": "process:nested:-7",
+      "expected": -11,
+      "actual": -11,
+      "pass": true
+    },
+    {
+      "id": "process:replace:-7",
+      "expected": -12,
+      "actual": -12,
+      "pass": true
+    },
+    {
+      "id": "process:pair:2147483647",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "process:nested:2147483647",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "id": "process:replace:2147483647",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "process:invalid-input",
+      "expected": "error:invalid-input",
+      "actual": "error:invalid-input",
+      "pass": true
+    },
+    {
+      "id": "process:bad-signature",
+      "expected": "error:incompatible",
+      "actual": "error:incompatible",
+      "pass": true
+    },
+    {
+      "id": "process:effect",
+      "expected": "error:effect-not-admitted",
+      "actual": "error:effect-not-admitted",
+      "pass": true
+    },
+    {
+      "id": "process:replace-in-host",
+      "expected": 17,
+      "actual": 17,
+      "pass": true
+    },
+    {
+      "id": "process:admission",
+      "expected": "error:not-admitted",
+      "actual": "error:not-admitted",
+      "pass": true
+    },
+    {
+      "id": "wasm:only-run-export",
+      "expected": [
+        "run"
+      ],
+      "actual": [
+        "run"
+      ],
+      "pass": true
+    },
+    {
+      "id": "wasm:native-link-type",
+      "expected": "LinkError",
+      "actual": "LinkError",
+      "pass": true
+    },
+    {
+      "id": "process:hidden-port",
+      "expected": "not-exported",
+      "actual": "not-exported",
+      "pass": true
+    }
+  ]
+}
