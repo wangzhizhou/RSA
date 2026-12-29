@@ -37,3 +37,10 @@ Ten synthetic scenarios were manually mapped to native, Fractal, Acme and RSA re
 - [Executable experiment](research/experiment-02/experiment-02.mjs) and [results](research/experiment-02/results.json)
 
 Both the independent candidate and the Acme-inspired projection passed 33/33 checks. Five semantic coordinates have ablation witnesses, not proof of separate primitive types. A standalone standard remains unjustified.
+
+### Experiment 03
+
+- [Conditional recursive composition and substitutability](docs/research/RECURSIVE-COMPOSITION-EXPERIMENT-03.md)
+- [Executable experiment](research/experiment-03/experiment-03.mjs) and [results](research/experiment-03/results.json)
+
+A restricted finite deterministic sequential profile is closed under admissible composition by structural induction; exact observable equivalence supports substitution under independently checked admission. 30/30 checks passed, including nesting depth 64. Not a general system theorem or novelty claim.
