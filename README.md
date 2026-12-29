@@ -30,3 +30,10 @@ Recursive composition is established prior art. Independent value remains unprov
 - [Executable observation fixture](research/experiment-01/experiment-01.mjs) and [recorded results](research/experiment-01/results.json)
 
 Ten synthetic scenarios were manually mapped to native, Fractal, Acme and RSA representations. The candidate observation harness passed 32/32 assertions; comparative semantic superiority is not established.
+
+### Experiment 02
+
+- [Representation equivalence and semantic ablation](docs/research/CROSS-DOMAIN-EXPERIMENT-02.md)
+- [Executable experiment](research/experiment-02/experiment-02.mjs) and [results](research/experiment-02/results.json)
+
+Both the independent candidate and the Acme-inspired projection passed 33/33 checks. Five semantic coordinates have ablation witnesses, not proof of separate primitive types. A standalone standard remains unjustified.
