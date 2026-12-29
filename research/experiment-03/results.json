@@ -1,0 +1,280 @@
+{
+  "summary": {
+    "assertions": 30,
+    "passed": 30
+  },
+  "results": [
+    {
+      "id": "C01-leaf",
+      "expected": {
+        "out": "1",
+        "effects": []
+      },
+      "actual": {
+        "out": "1",
+        "effects": []
+      },
+      "pass": true
+    },
+    {
+      "id": "C02-compose",
+      "expected": {
+        "out": "one",
+        "effects": [
+          "log"
+        ]
+      },
+      "actual": {
+        "out": "one",
+        "effects": [
+          "log"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "id": "C03-compose-second-input",
+      "expected": {
+        "out": "zero",
+        "effects": [
+          "log"
+        ]
+      },
+      "actual": {
+        "out": "zero",
+        "effects": [
+          "log"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "id": "C04-nest-depth-2",
+      "expected": {
+        "out": "1",
+        "effects": [
+          "log"
+        ]
+      },
+      "actual": {
+        "out": "1",
+        "effects": [
+          "log"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "id": "C05-nest-depth-3",
+      "expected": {
+        "out": "one",
+        "effects": [
+          "log",
+          "log"
+        ]
+      },
+      "actual": {
+        "out": "one",
+        "effects": [
+          "log",
+          "log"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "id": "C06-depth",
+      "expected": 3,
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "id": "C07-boundary",
+      "expected": {
+        "input": [
+          "0",
+          "1"
+        ],
+        "output": [
+          "one",
+          "zero"
+        ],
+        "effects": [
+          "log"
+        ],
+        "exports": [
+          "run"
+        ]
+      },
+      "actual": {
+        "input": [
+          "0",
+          "1"
+        ],
+        "output": [
+          "one",
+          "zero"
+        ],
+        "effects": [
+          "log"
+        ],
+        "exports": [
+          "run"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "id": "C08-hidden-child",
+      "expected": "error:not-exported",
+      "actual": "error:not-exported",
+      "pass": true
+    },
+    {
+      "id": "C09-outside-domain",
+      "expected": "error:outside-domain",
+      "actual": "error:outside-domain",
+      "pass": true
+    },
+    {
+      "id": "C10-exhaustive-equivalence",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "C11-substitute-whole-host",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "C12-same-signature-different-output",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "C13-reject-substitution",
+      "expected": "error:contract-mismatch",
+      "actual": "error:contract-mismatch",
+      "pass": true
+    },
+    {
+      "id": "C14-same-effect-set-different-trace",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "C15-unapproved-extension",
+      "expected": "error:extension-not-admitted",
+      "actual": "error:extension-not-admitted",
+      "pass": true
+    },
+    {
+      "id": "C16-incompatible",
+      "expected": "error:incompatible-binding",
+      "actual": "error:incompatible-binding",
+      "pass": true
+    },
+    {
+      "id": "C17-denied-effect",
+      "expected": "error:effect-ceiling",
+      "actual": "error:effect-ceiling",
+      "pass": true
+    },
+    {
+      "id": "C18-nested-effect-no-escalation",
+      "expected": "error:effect-ceiling",
+      "actual": "error:effect-ceiling",
+      "pass": true
+    },
+    {
+      "id": "C19-inner-effect-no-escalation",
+      "expected": "error:effect-ceiling",
+      "actual": "error:effect-ceiling",
+      "pass": true
+    },
+    {
+      "id": "C20-non-total",
+      "expected": "error:non-total",
+      "actual": "error:non-total",
+      "pass": true
+    },
+    {
+      "id": "C21-out-of-range",
+      "expected": "error:invalid-table",
+      "actual": "error:invalid-table",
+      "pass": true
+    },
+    {
+      "id": "C22-duplicate-child-id",
+      "expected": "error:duplicate-child-id",
+      "actual": "error:duplicate-child-id",
+      "pass": true
+    },
+    {
+      "id": "C23-cycle",
+      "expected": "error:containment-cycle",
+      "actual": "error:containment-cycle",
+      "pass": true
+    },
+    {
+      "id": "C24-arbitrary-finite-depth",
+      "expected": 64,
+      "actual": 64,
+      "pass": true
+    },
+    {
+      "id": "C25-detach-preserves-other-membership",
+      "expected": [
+        [
+          "Q",
+          "X"
+        ]
+      ],
+      "actual": [
+        [
+          "Q",
+          "X"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "id": "C26-detach-preserves-liveness",
+      "expected": [
+        "X"
+      ],
+      "actual": [
+        "X"
+      ],
+      "pass": true
+    },
+    {
+      "id": "C27-host-not-destroy-authority",
+      "expected": "error:no-destroy-authority",
+      "actual": "error:no-destroy-authority",
+      "pass": true
+    },
+    {
+      "id": "C28-owner-with-live-membership",
+      "expected": "error:live-membership",
+      "actual": "error:live-membership",
+      "pass": true
+    },
+    {
+      "id": "C29-explicit-destroy-after-detach",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "id": "C30-valid-parts-not-always-composable",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ]
+}

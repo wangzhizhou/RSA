@@ -1,0 +1,309 @@
+{
+  "model": {
+    "schema": "candidate-0",
+    "observations": [
+      {
+        "caseId": "SC-01",
+        "subject": "browser",
+        "target": "ext",
+        "relation": "hosts",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-01",
+        "subject": "ext",
+        "target": "site",
+        "relation": "read",
+        "scope": "t1",
+        "value": "deny"
+      },
+      {
+        "caseId": "SC-02",
+        "subject": "paper",
+        "target": "A",
+        "relation": "hosts",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-02",
+        "subject": "paper",
+        "target": "B",
+        "relation": "hosts",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-02",
+        "subject": "B",
+        "target": "A",
+        "relation": "depends",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-02",
+        "subject": "A",
+        "target": "B",
+        "relation": "contains",
+        "scope": "t1",
+        "value": "no"
+      },
+      {
+        "caseId": "SC-03",
+        "subject": "host",
+        "target": "client",
+        "relation": "hosts",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-03",
+        "subject": "client",
+        "target": "remote",
+        "relation": "session",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-03",
+        "subject": "remote",
+        "target": "tool",
+        "relation": "exposes",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-04",
+        "subject": "C1",
+        "target": "X",
+        "relation": "contains",
+        "scope": "t0",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-04",
+        "subject": "C2",
+        "target": "X",
+        "relation": "contains",
+        "scope": "t0",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-04",
+        "subject": "C1",
+        "target": "X",
+        "relation": "contains",
+        "scope": "t1",
+        "value": "no"
+      },
+      {
+        "caseId": "SC-04",
+        "subject": "C2",
+        "target": "X",
+        "relation": "contains",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-05",
+        "subject": "I1",
+        "target": "D",
+        "relation": "instanceOf",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-05",
+        "subject": "I2",
+        "target": "D",
+        "relation": "instanceOf",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-06",
+        "subject": "K",
+        "target": "X",
+        "relation": "contains",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-06",
+        "subject": "X",
+        "target": "p",
+        "relation": "exposes",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-06",
+        "subject": "X",
+        "target": "q",
+        "relation": "exposes",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-06",
+        "subject": "K",
+        "target": "p",
+        "relation": "exposes",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-06",
+        "subject": "K",
+        "target": "q",
+        "relation": "exposes",
+        "scope": "t1",
+        "value": "no"
+      },
+      {
+        "caseId": "SC-07",
+        "subject": "service",
+        "target": "api",
+        "relation": "interface",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-08",
+        "subject": "paper",
+        "target": "A",
+        "relation": "hosts",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-08",
+        "subject": "paper",
+        "target": "B",
+        "relation": "hosts",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-08",
+        "subject": "A",
+        "target": "B",
+        "relation": "depends",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-08",
+        "subject": "B",
+        "target": "A",
+        "relation": "depends",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SC-08",
+        "subject": "paper",
+        "target": "cycle",
+        "relation": "load",
+        "scope": "t1",
+        "value": "reject"
+      },
+      {
+        "caseId": "SC-09",
+        "subject": "import",
+        "target": "export",
+        "relation": "compatible",
+        "scope": "t1",
+        "value": "no"
+      },
+      {
+        "caseId": "SC-09",
+        "subject": "proposal",
+        "target": "result",
+        "relation": "compose",
+        "scope": "t1",
+        "value": "reject"
+      },
+      {
+        "caseId": "SC-10",
+        "subject": "browser",
+        "target": "ext",
+        "relation": "hosts",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "CONFLICT",
+        "subject": "E",
+        "target": "W",
+        "relation": "read",
+        "scope": "t1",
+        "value": "allow"
+      },
+      {
+        "caseId": "CONFLICT",
+        "subject": "E",
+        "target": "W",
+        "relation": "read",
+        "scope": "t1",
+        "value": "deny"
+      },
+      {
+        "caseId": "CYCLE",
+        "subject": "A",
+        "target": "B",
+        "relation": "contains",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "CYCLE",
+        "subject": "B",
+        "target": "A",
+        "relation": "contains",
+        "scope": "t1",
+        "value": "yes"
+      },
+      {
+        "caseId": "SCOPE",
+        "subject": "E",
+        "target": "W",
+        "relation": "read",
+        "scope": "t0",
+        "value": "allow"
+      },
+      {
+        "caseId": "SCOPE",
+        "subject": "E",
+        "target": "W",
+        "relation": "read",
+        "scope": "t1",
+        "value": "deny"
+      }
+    ]
+  },
+  "resources": {
+    "resources": [
+      {
+        "resource": "disk",
+        "scope": "t1",
+        "capacity": 10,
+        "claims": [
+          6,
+          5
+        ]
+      },
+      {
+        "resource": "disk",
+        "scope": "t2",
+        "capacity": 10,
+        "claims": [
+          6,
+          4
+        ]
+      }
+    ]
+  }
+}

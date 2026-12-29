@@ -1,0 +1,503 @@
+{
+  "invert": {
+    "kind": "leaf",
+    "id": "invert",
+    "input": [
+      "0",
+      "1"
+    ],
+    "output": [
+      "0",
+      "1"
+    ],
+    "rows": [
+      {
+        "in": "0",
+        "out": "1",
+        "effects": []
+      },
+      {
+        "in": "1",
+        "out": "0",
+        "effects": []
+      }
+    ]
+  },
+  "encode": {
+    "kind": "leaf",
+    "id": "encode",
+    "input": [
+      "0",
+      "1"
+    ],
+    "output": [
+      "zero",
+      "one"
+    ],
+    "rows": [
+      {
+        "in": "0",
+        "out": "zero",
+        "effects": [
+          "log"
+        ]
+      },
+      {
+        "in": "1",
+        "out": "one",
+        "effects": [
+          "log"
+        ]
+      }
+    ]
+  },
+  "decode": {
+    "kind": "leaf",
+    "id": "decode",
+    "input": [
+      "zero",
+      "one"
+    ],
+    "output": [
+      "0",
+      "1"
+    ],
+    "rows": [
+      {
+        "in": "zero",
+        "out": "0",
+        "effects": []
+      },
+      {
+        "in": "one",
+        "out": "1",
+        "effects": []
+      }
+    ]
+  },
+  "direct": {
+    "kind": "leaf",
+    "id": "direct",
+    "input": [
+      "0",
+      "1"
+    ],
+    "output": [
+      "zero",
+      "one"
+    ],
+    "rows": [
+      {
+        "in": "0",
+        "out": "one",
+        "effects": [
+          "log"
+        ]
+      },
+      {
+        "in": "1",
+        "out": "zero",
+        "effects": [
+          "log"
+        ]
+      }
+    ]
+  },
+  "inner": {
+    "kind": "composite",
+    "id": "inner",
+    "children": [
+      {
+        "kind": "leaf",
+        "id": "invert",
+        "input": [
+          "0",
+          "1"
+        ],
+        "output": [
+          "0",
+          "1"
+        ],
+        "rows": [
+          {
+            "in": "0",
+            "out": "1",
+            "effects": []
+          },
+          {
+            "in": "1",
+            "out": "0",
+            "effects": []
+          }
+        ]
+      },
+      {
+        "kind": "leaf",
+        "id": "encode",
+        "input": [
+          "0",
+          "1"
+        ],
+        "output": [
+          "zero",
+          "one"
+        ],
+        "rows": [
+          {
+            "in": "0",
+            "out": "zero",
+            "effects": [
+              "log"
+            ]
+          },
+          {
+            "in": "1",
+            "out": "one",
+            "effects": [
+              "log"
+            ]
+          }
+        ]
+      }
+    ],
+    "allowed": [
+      "invert",
+      "encode"
+    ],
+    "ceiling": [
+      "log"
+    ]
+  },
+  "outer": {
+    "kind": "composite",
+    "id": "outer",
+    "children": [
+      {
+        "kind": "composite",
+        "id": "inner",
+        "children": [
+          {
+            "kind": "leaf",
+            "id": "invert",
+            "input": [
+              "0",
+              "1"
+            ],
+            "output": [
+              "0",
+              "1"
+            ],
+            "rows": [
+              {
+                "in": "0",
+                "out": "1",
+                "effects": []
+              },
+              {
+                "in": "1",
+                "out": "0",
+                "effects": []
+              }
+            ]
+          },
+          {
+            "kind": "leaf",
+            "id": "encode",
+            "input": [
+              "0",
+              "1"
+            ],
+            "output": [
+              "zero",
+              "one"
+            ],
+            "rows": [
+              {
+                "in": "0",
+                "out": "zero",
+                "effects": [
+                  "log"
+                ]
+              },
+              {
+                "in": "1",
+                "out": "one",
+                "effects": [
+                  "log"
+                ]
+              }
+            ]
+          }
+        ],
+        "allowed": [
+          "invert",
+          "encode"
+        ],
+        "ceiling": [
+          "log"
+        ]
+      },
+      {
+        "kind": "leaf",
+        "id": "decode",
+        "input": [
+          "zero",
+          "one"
+        ],
+        "output": [
+          "0",
+          "1"
+        ],
+        "rows": [
+          {
+            "in": "zero",
+            "out": "0",
+            "effects": []
+          },
+          {
+            "in": "one",
+            "out": "1",
+            "effects": []
+          }
+        ]
+      }
+    ],
+    "allowed": [
+      "inner",
+      "decode"
+    ],
+    "ceiling": [
+      "log"
+    ]
+  },
+  "top": {
+    "kind": "composite",
+    "id": "top",
+    "children": [
+      {
+        "kind": "composite",
+        "id": "outer",
+        "children": [
+          {
+            "kind": "composite",
+            "id": "inner",
+            "children": [
+              {
+                "kind": "leaf",
+                "id": "invert",
+                "input": [
+                  "0",
+                  "1"
+                ],
+                "output": [
+                  "0",
+                  "1"
+                ],
+                "rows": [
+                  {
+                    "in": "0",
+                    "out": "1",
+                    "effects": []
+                  },
+                  {
+                    "in": "1",
+                    "out": "0",
+                    "effects": []
+                  }
+                ]
+              },
+              {
+                "kind": "leaf",
+                "id": "encode",
+                "input": [
+                  "0",
+                  "1"
+                ],
+                "output": [
+                  "zero",
+                  "one"
+                ],
+                "rows": [
+                  {
+                    "in": "0",
+                    "out": "zero",
+                    "effects": [
+                      "log"
+                    ]
+                  },
+                  {
+                    "in": "1",
+                    "out": "one",
+                    "effects": [
+                      "log"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "allowed": [
+              "invert",
+              "encode"
+            ],
+            "ceiling": [
+              "log"
+            ]
+          },
+          {
+            "kind": "leaf",
+            "id": "decode",
+            "input": [
+              "zero",
+              "one"
+            ],
+            "output": [
+              "0",
+              "1"
+            ],
+            "rows": [
+              {
+                "in": "zero",
+                "out": "0",
+                "effects": []
+              },
+              {
+                "in": "one",
+                "out": "1",
+                "effects": []
+              }
+            ]
+          }
+        ],
+        "allowed": [
+          "inner",
+          "decode"
+        ],
+        "ceiling": [
+          "log"
+        ]
+      },
+      {
+        "kind": "leaf",
+        "id": "encode",
+        "input": [
+          "0",
+          "1"
+        ],
+        "output": [
+          "zero",
+          "one"
+        ],
+        "rows": [
+          {
+            "in": "0",
+            "out": "zero",
+            "effects": [
+              "log"
+            ]
+          },
+          {
+            "in": "1",
+            "out": "one",
+            "effects": [
+              "log"
+            ]
+          }
+        ]
+      }
+    ],
+    "allowed": [
+      "outer",
+      "encode"
+    ],
+    "ceiling": [
+      "log"
+    ]
+  },
+  "host": {
+    "kind": "composite",
+    "id": "host",
+    "children": [
+      {
+        "kind": "leaf",
+        "id": "direct",
+        "input": [
+          "0",
+          "1"
+        ],
+        "output": [
+          "zero",
+          "one"
+        ],
+        "rows": [
+          {
+            "in": "0",
+            "out": "one",
+            "effects": [
+              "log"
+            ]
+          },
+          {
+            "in": "1",
+            "out": "zero",
+            "effects": [
+              "log"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "leaf",
+        "id": "decode",
+        "input": [
+          "zero",
+          "one"
+        ],
+        "output": [
+          "0",
+          "1"
+        ],
+        "rows": [
+          {
+            "in": "zero",
+            "out": "0",
+            "effects": []
+          },
+          {
+            "in": "one",
+            "out": "1",
+            "effects": []
+          }
+        ]
+      }
+    ],
+    "allowed": [
+      "direct",
+      "inner",
+      "decode"
+    ],
+    "ceiling": [
+      "log"
+    ]
+  },
+  "shared": {
+    "membership": [
+      [
+        "P",
+        "X"
+      ],
+      [
+        "Q",
+        "X"
+      ]
+    ],
+    "live": [
+      "X"
+    ],
+    "destroyGrants": [
+      [
+        "owner",
+        "X"
+      ]
+    ]
+  }
+}

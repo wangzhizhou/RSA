@@ -1,0 +1,543 @@
+{
+  "summary": {
+    "assertions": 33,
+    "rsaPassed": 33,
+    "acmePassed": 33,
+    "agreement": 33,
+    "ablationWitnesses": 5
+  },
+  "metric": {
+    "observations": 35,
+    "rsaRecordFields": 6,
+    "acmeComponents": 38,
+    "acmeConnectors": 35,
+    "acmeAttachments": 70,
+    "rsaCompactBytes": 3440,
+    "acmeCompactBytes": 13115
+  },
+  "results": [
+    {
+      "id": "SC-01",
+      "question": [
+        "browser",
+        "ext",
+        "hosts",
+        "t1"
+      ],
+      "expected": "yes",
+      "rsa": "yes",
+      "acme": "yes"
+    },
+    {
+      "id": "SC-01",
+      "question": [
+        "ext",
+        "site",
+        "read",
+        "t1"
+      ],
+      "expected": "deny",
+      "rsa": "deny",
+      "acme": "deny"
+    },
+    {
+      "id": "SC-02",
+      "question": [
+        "B",
+        "A",
+        "depends",
+        "t1"
+      ],
+      "expected": "yes",
+      "rsa": "yes",
+      "acme": "yes"
+    },
+    {
+      "id": "SC-02",
+      "question": [
+        "A",
+        "B",
+        "contains",
+        "t1"
+      ],
+      "expected": "no",
+      "rsa": "no",
+      "acme": "no"
+    },
+    {
+      "id": "SC-02",
+      "question": [
+        "paper",
+        "B",
+        "hosts",
+        "t1"
+      ],
+      "expected": "yes",
+      "rsa": "yes",
+      "acme": "yes"
+    },
+    {
+      "id": "SC-03",
+      "question": [
+        "client",
+        "remote",
+        "session",
+        "t1"
+      ],
+      "expected": "yes",
+      "rsa": "yes",
+      "acme": "yes"
+    },
+    {
+      "id": "SC-03",
+      "question": [
+        "host",
+        "remote",
+        "stop",
+        "t1"
+      ],
+      "expected": "unknown",
+      "rsa": "unknown",
+      "acme": "unknown"
+    },
+    {
+      "id": "SC-03",
+      "question": [
+        "client",
+        "tool",
+        "invoke",
+        "t1"
+      ],
+      "expected": "unknown",
+      "rsa": "unknown",
+      "acme": "unknown"
+    },
+    {
+      "id": "SC-04",
+      "question": [
+        "C2",
+        "X",
+        "contains",
+        "t1"
+      ],
+      "expected": "yes",
+      "rsa": "yes",
+      "acme": "yes"
+    },
+    {
+      "id": "SC-04",
+      "question": [
+        "C1",
+        "X",
+        "contains",
+        "t1"
+      ],
+      "expected": "no",
+      "rsa": "no",
+      "acme": "no"
+    },
+    {
+      "id": "SC-04",
+      "question": [
+        "C1",
+        "X",
+        "destroy",
+        "t1"
+      ],
+      "expected": "unknown",
+      "rsa": "unknown",
+      "acme": "unknown"
+    },
+    {
+      "id": "SC-04",
+      "question": [
+        "C1",
+        "X",
+        "contains",
+        "t0"
+      ],
+      "expected": "yes",
+      "rsa": "yes",
+      "acme": "yes"
+    },
+    {
+      "id": "SC-05",
+      "question": [
+        "I1",
+        "D",
+        "instanceOf",
+        "t1"
+      ],
+      "expected": "yes",
+      "rsa": "yes",
+      "acme": "yes"
+    },
+    {
+      "id": "SC-05",
+      "question": [
+        "I2",
+        "D",
+        "instanceOf",
+        "t1"
+      ],
+      "expected": "yes",
+      "rsa": "yes",
+      "acme": "yes"
+    },
+    {
+      "id": "SC-06",
+      "question": [
+        "K",
+        "p",
+        "exposes",
+        "t1"
+      ],
+      "expected": "yes",
+      "rsa": "yes",
+      "acme": "yes"
+    },
+    {
+      "id": "SC-06",
+      "question": [
+        "K",
+        "q",
+        "exposes",
+        "t1"
+      ],
+      "expected": "no",
+      "rsa": "no",
+      "acme": "no"
+    },
+    {
+      "id": "SC-06",
+      "question": [
+        "X",
+        "q",
+        "exposes",
+        "t1"
+      ],
+      "expected": "yes",
+      "rsa": "yes",
+      "acme": "yes"
+    },
+    {
+      "id": "SC-07",
+      "question": [
+        "service",
+        "api",
+        "interface",
+        "t1"
+      ],
+      "expected": "yes",
+      "rsa": "yes",
+      "acme": "yes"
+    },
+    {
+      "id": "SC-07",
+      "question": [
+        "observer",
+        "service",
+        "stop",
+        "t1"
+      ],
+      "expected": "unknown",
+      "rsa": "unknown",
+      "acme": "unknown"
+    },
+    {
+      "id": "SC-08",
+      "question": [
+        "paper",
+        "cycle",
+        "load",
+        "t1"
+      ],
+      "expected": "reject",
+      "rsa": "reject",
+      "acme": "reject"
+    },
+    {
+      "id": "SC-09",
+      "question": [
+        "import",
+        "export",
+        "compatible",
+        "t1"
+      ],
+      "expected": "no",
+      "rsa": "no",
+      "acme": "no"
+    },
+    {
+      "id": "SC-09",
+      "question": [
+        "proposal",
+        "result",
+        "compose",
+        "t1"
+      ],
+      "expected": "reject",
+      "rsa": "reject",
+      "acme": "reject"
+    },
+    {
+      "id": "SC-10",
+      "question": [
+        "ext",
+        "site",
+        "read",
+        "t1"
+      ],
+      "expected": "unknown",
+      "rsa": "unknown",
+      "acme": "unknown"
+    },
+    {
+      "id": "CONFLICT",
+      "question": [
+        "E",
+        "W",
+        "read",
+        "t1"
+      ],
+      "expected": "conflict",
+      "rsa": "conflict",
+      "acme": "conflict"
+    },
+    {
+      "id": "SCOPE",
+      "question": [
+        "E",
+        "W",
+        "read",
+        "t0"
+      ],
+      "expected": "allow",
+      "rsa": "allow",
+      "acme": "allow"
+    },
+    {
+      "id": "SCOPE",
+      "question": [
+        "E",
+        "W",
+        "read",
+        "t1"
+      ],
+      "expected": "deny",
+      "rsa": "deny",
+      "acme": "deny"
+    },
+    {
+      "id": "SCOPE",
+      "question": [
+        "E",
+        "W",
+        "read",
+        "t2"
+      ],
+      "expected": "unknown",
+      "rsa": "unknown",
+      "acme": "unknown"
+    },
+    {
+      "id": "SC-04",
+      "question": [
+        "observed-cycle",
+        "contains",
+        "t1"
+      ],
+      "expected": false,
+      "rsa": false,
+      "acme": false
+    },
+    {
+      "id": "SC-08",
+      "question": [
+        "observed-cycle",
+        "depends",
+        "t1"
+      ],
+      "expected": true,
+      "rsa": true,
+      "acme": true
+    },
+    {
+      "id": "SC-08",
+      "question": [
+        "observed-cycle",
+        "contains",
+        "t1"
+      ],
+      "expected": false,
+      "rsa": false,
+      "acme": false
+    },
+    {
+      "id": "CYCLE",
+      "question": [
+        "observed-cycle",
+        "contains",
+        "t1"
+      ],
+      "expected": true,
+      "rsa": true,
+      "acme": true
+    },
+    {
+      "id": "SC-09-resource",
+      "question": [
+        "t1"
+      ],
+      "expected": "reject",
+      "rsa": "reject",
+      "acme": "reject"
+    },
+    {
+      "id": "SC-09-resource",
+      "question": [
+        "t2"
+      ],
+      "expected": "accept",
+      "rsa": "accept",
+      "acme": "accept"
+    }
+  ],
+  "ablations": [
+    {
+      "field": "subject",
+      "originalDistinct": true,
+      "collapsed": true,
+      "worldA": [
+        "a",
+        "x",
+        "hosts",
+        "t1",
+        "yes"
+      ],
+      "worldB": [
+        "b",
+        "x",
+        "hosts",
+        "t1",
+        "yes"
+      ],
+      "question": [
+        "a",
+        "x",
+        "hosts",
+        "t1"
+      ],
+      "answerA": "yes",
+      "answerB": "unknown"
+    },
+    {
+      "field": "target",
+      "originalDistinct": true,
+      "collapsed": true,
+      "worldA": [
+        "a",
+        "x",
+        "hosts",
+        "t1",
+        "yes"
+      ],
+      "worldB": [
+        "a",
+        "y",
+        "hosts",
+        "t1",
+        "yes"
+      ],
+      "question": [
+        "a",
+        "x",
+        "hosts",
+        "t1"
+      ],
+      "answerA": "yes",
+      "answerB": "unknown"
+    },
+    {
+      "field": "relation",
+      "originalDistinct": true,
+      "collapsed": true,
+      "worldA": [
+        "a",
+        "x",
+        "hosts",
+        "t1",
+        "yes"
+      ],
+      "worldB": [
+        "a",
+        "x",
+        "contains",
+        "t1",
+        "yes"
+      ],
+      "question": [
+        "a",
+        "x",
+        "hosts",
+        "t1"
+      ],
+      "answerA": "yes",
+      "answerB": "unknown"
+    },
+    {
+      "field": "scope",
+      "originalDistinct": true,
+      "collapsed": true,
+      "worldA": [
+        "a",
+        "x",
+        "hosts",
+        "t1",
+        "yes"
+      ],
+      "worldB": [
+        "a",
+        "x",
+        "hosts",
+        "t2",
+        "yes"
+      ],
+      "question": [
+        "a",
+        "x",
+        "hosts",
+        "t1"
+      ],
+      "answerA": "yes",
+      "answerB": "unknown"
+    },
+    {
+      "field": "value",
+      "originalDistinct": true,
+      "collapsed": true,
+      "worldA": [
+        "a",
+        "x",
+        "read",
+        "t1",
+        "allow"
+      ],
+      "worldB": [
+        "a",
+        "x",
+        "read",
+        "t1",
+        "deny"
+      ],
+      "question": [
+        "a",
+        "x",
+        "read",
+        "t1"
+      ],
+      "answerA": "allow",
+      "answerB": "deny"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "cases": 10,
+  "assertions": 32,
+  "passed": 32,
+  "results": [
+    {
+      "id": "SC-01",
+      "label": "hosts browser ext t1",
+      "actual": "yes",
+      "expected": "yes",
+      "pass": true
+    },
+    {
+      "id": "SC-01",
+      "label": "read ext site t1",
+      "actual": "deny",
+      "expected": "deny",
+      "pass": true
+    },
+    {
+      "id": "SC-02",
+      "label": "depends B A t1",
+      "actual": "yes",
+      "expected": "yes",
+      "pass": true
+    },
+    {
+      "id": "SC-02",
+      "label": "contains A B t1",
+      "actual": "no",
+      "expected": "no",
+      "pass": true
+    },
+    {
+      "id": "SC-02",
+      "label": "hosts paper B t1",
+      "actual": "yes",
+      "expected": "yes",
+      "pass": true
+    },
+    {
+      "id": "SC-03",
+      "label": "session client remote t1",
+      "actual": "yes",
+      "expected": "yes",
+      "pass": true
+    },
+    {
+      "id": "SC-03",
+      "label": "stop host remote t1",
+      "actual": "unknown",
+      "expected": "unknown",
+      "pass": true
+    },
+    {
+      "id": "SC-03",
+      "label": "invoke client tool t1",
+      "actual": "unknown",
+      "expected": "unknown",
+      "pass": true
+    },
+    {
+      "id": "SC-04",
+      "label": "contains C2 X t1",
+      "actual": "yes",
+      "expected": "yes",
+      "pass": true
+    },
+    {
+      "id": "SC-04",
+      "label": "contains C1 X t1",
+      "actual": "no",
+      "expected": "no",
+      "pass": true
+    },
+    {
+      "id": "SC-04",
+      "label": "destroy C1 X t1",
+      "actual": "unknown",
+      "expected": "unknown",
+      "pass": true
+    },
+    {
+      "id": "SC-04",
+      "label": "no observed containment cycle",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "id": "SC-05",
+      "label": "instanceOf I1 D t1",
+      "actual": "yes",
+      "expected": "yes",
+      "pass": true
+    },
+    {
+      "id": "SC-05",
+      "label": "instanceOf I2 D t1",
+      "actual": "yes",
+      "expected": "yes",
+      "pass": true
+    },
+    {
+      "id": "SC-05",
+      "label": "sameInstance I1 I2 t1",
+      "actual": "no",
+      "expected": "no",
+      "pass": true
+    },
+    {
+      "id": "SC-06",
+      "label": "exposes K p t1",
+      "actual": "yes",
+      "expected": "yes",
+      "pass": true
+    },
+    {
+      "id": "SC-06",
+      "label": "exposes K q t1",
+      "actual": "no",
+      "expected": "no",
+      "pass": true
+    },
+    {
+      "id": "SC-06",
+      "label": "exposes X q t1",
+      "actual": "yes",
+      "expected": "yes",
+      "pass": true
+    },
+    {
+      "id": "SC-07",
+      "label": "interface service api t1",
+      "actual": "yes",
+      "expected": "yes",
+      "pass": true
+    },
+    {
+      "id": "SC-07",
+      "label": "stop observer service t1",
+      "actual": "unknown",
+      "expected": "unknown",
+      "pass": true
+    },
+    {
+      "id": "SC-08",
+      "label": "observed dependency cycle",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "id": "SC-08",
+      "label": "no observed containment cycle (not proof of complete graph)",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "id": "SC-08",
+      "label": "load paper cycle t1",
+      "actual": "reject",
+      "expected": "reject",
+      "pass": true
+    },
+    {
+      "id": "SC-09",
+      "label": "compatible import export t1",
+      "actual": "no",
+      "expected": "no",
+      "pass": true
+    },
+    {
+      "id": "SC-09",
+      "label": "compose proposal result t1",
+      "actual": "reject",
+      "expected": "reject",
+      "pass": true
+    },
+    {
+      "id": "SC-10",
+      "label": "read ext site t1",
+      "actual": "unknown",
+      "expected": "unknown",
+      "pass": true
+    },
+    {
+      "id": "NEG-01",
+      "label": "missing denial is unknown",
+      "actual": "unknown",
+      "expected": "unknown",
+      "pass": true
+    },
+    {
+      "id": "NEG-02",
+      "label": "conflicting decisions are unknown",
+      "actual": "unknown",
+      "expected": "unknown",
+      "pass": true
+    },
+    {
+      "id": "NEG-03",
+      "label": "different observation scope is unknown",
+      "actual": "unknown",
+      "expected": "unknown",
+      "pass": true
+    },
+    {
+      "id": "NEG-04",
+      "label": "explicit cycle detected",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "id": "NEG-05",
+      "label": "session does not grant invocation",
+      "actual": "unknown",
+      "expected": "unknown",
+      "pass": true
+    },
+    {
+      "id": "NEG-06",
+      "label": "internal export not inferred at boundary",
+      "actual": "unknown",
+      "expected": "unknown",
+      "pass": true
+    }
+  ]
+}
