@@ -26,3 +26,7 @@ Links are research leads, not a verified bibliography. Record version, section, 
 
 ## Candidate research hypotheses
 Role relativity, cross-runtime mapping, composition closure and independently typed governance relationships may form a useful minimal model. Each has prior art; novelty is unestablished.
+
+## Follow-up evidence review (2026-12-29)
+
+See [primary-source evidence](research/PRIOR-ART-EVIDENCE.md), [semantic challenges](research/SEMANTIC-CHALLENGES.md), and [candidate decision](research/PHASE-0-DECISION.md). Acme is now a priority baseline alongside Fractal, GCM and WASM. Correction: ETSI TS 102 830 is the GCM Fractal Management API; TS 102 829 is the GCM Fractal ADL. The selected-clause review supersedes the preliminary comparison where they differ.
