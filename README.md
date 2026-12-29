@@ -1,0 +1,17 @@
+# RSA — Recursive System Architecture
+
+A research project exploring a minimal, implementation-independent metamodel for recursively composable systems.
+
+RSA（递归系统架构）探索系统与扩展的统一抽象：宿主与插件是相对角色，而非固定实体类型。组合后的系统仍可参与组合。
+
+**Status: Phase 0 / research draft.** No normative specification, universal applicability, originality or implementation conformance is claimed.
+
+## Research documents
+
+- [Vision](docs/VISION.md)
+- [Prior art](docs/PRIOR-ART.md)
+- [Candidate core metamodel](docs/CORE-METAMODEL.md)
+- [Roadmap](docs/ROADMAP.md)
+- [Open questions](docs/OPEN-QUESTIONS.md)
+
+RSA is not a universal runtime. Existing runtimes may be mapped through domain profiles. PACN remains an independent project.
