@@ -31,3 +31,7 @@ Identity, manifest, capability, interface, lifecycle, composition, security, res
 OS/application/browser extension; Paper/plugin/internal module; WASM composite; Agent/tool/sub-agent; PACN node/capability/task. Map entities and relationships separately; PACN tasks are not automatically units or synchronous calls.
 
 Negative cases: containment cycle, incompatible interface binding, unauthorized access, shared component with conflicting lifecycle owners, opaque external service. Define expected acceptance or rejection before implementing.
+
+## Experiment 02 qualification
+
+The [experiment report](research/CROSS-DOMAIN-EXPERIMENT-02.md) demonstrates preservation of selected scoped facts, not necessity of first-class Unit, Interface, Relation or Observation types. Treat unknown and contradictory evidence as distinct candidate states. The original composition-closure hypothesis remains untested; boundary substitution and extension admissibility require explicit counterexamples before freezing any core model.
